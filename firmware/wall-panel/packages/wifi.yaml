@@ -6,6 +6,10 @@
 packages:
   common: !include common.yaml
 
+ota:
+  - platform: esphome
+    encryption:
+
 api:
   encryption:
     key: ${api_key}
@@ -216,7 +220,7 @@ interval:
                 data_template:
                   temperature: "{{ target_val }}"
                 variables:
-                  target_val: |-
+                  target_val: !lambda |-
                     return id(local_target_temp);
       - if:
           condition:
@@ -229,7 +233,7 @@ interval:
                 data_template:
                   hvac_mode: "{{ mode_val }}"
                 variables:
-                  mode_val: |-
+                  mode_val: !lambda |-
                     if (id(local_heat_mode) >= 0.5f) return std::string("heat");
                     return std::string("off");
       - if:
@@ -243,7 +247,7 @@ interval:
                 data_template:
                   brightness: "{{ bri_val }}"
                 variables:
-                  bri_val: |-
+                  bri_val: !lambda |-
                     return (int)(id(local_brightness) * 255.0f);
       - if:
           condition:

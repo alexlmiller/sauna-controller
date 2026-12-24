@@ -7,6 +7,10 @@
 packages:
   common: !include common.yaml
 
+ota:
+  platform: esphome
+  password: ${ota_password}
+
 ############### UART ###############
 
 uart:

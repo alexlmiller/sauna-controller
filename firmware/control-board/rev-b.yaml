@@ -23,7 +23,6 @@ substitutions:
   wifi_ssid: !secret wifi_ssid
   wifi_password: !secret wifi_password
   wifi_fallback_pw: !secret wifi_fallback_pw
-  ota_password: !secret ota_password
   api_key: !secret api_key
   syslog_host: !secret syslog_host
 

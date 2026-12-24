@@ -35,8 +35,8 @@ syslog:
   strip: true
 
 ota:
-  platform: esphome
-  password: ${ota_password}
+  - platform: esphome
+    encryption:
 
 api:
   encryption:
