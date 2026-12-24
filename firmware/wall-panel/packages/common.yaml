@@ -209,12 +209,8 @@ spi:
   clk_pin: 2
   mosi_pin: 1
 
-external_components:
-  - source: github://sEbola76/Makerfabs
-    components: [cst826]
-
 touchscreen:
-  platform: cst826
+  platform: cst816  # Native driver supports the CST826 on this panel.
   id: panel_touch
   i2c_id: bus_a
   skip_probe: true
