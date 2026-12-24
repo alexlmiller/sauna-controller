@@ -50,10 +50,6 @@ wifi:
   ssid: ${wifi_ssid}
   password: ${wifi_password}
 
-ota:
-  platform: esphome
-  password: ${ota_password}
-
 ############### GLOBALS ###############
 globals:
   # Sync state
