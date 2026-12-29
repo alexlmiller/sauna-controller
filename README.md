@@ -13,6 +13,14 @@ Both current build paths use the same Rev B firmware and pin map. The optional
 wall panel uses an Elecrow CrowPanel 2.1" rotary display over a short wired UART
 link, with a WiFi/Home Assistant panel target available for desk testing.
 
+## Try it with an agent
+
+```text
+Read AGENTS.md in https://github.com/alexlmiller/sauna-controller first.
+Check the wired wall panel configuration using dummy values in a fresh checkout.
+Show me where the package is defined. Do not flash or operate any hardware.
+```
+
 ## Safety
 
 This project is for **convenience control only**. It is not a primary safety
