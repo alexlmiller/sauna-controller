@@ -23,4 +23,4 @@ Expect `Configuration is valid!` and exit 0. Stop there. ESPHome warns about pla
 
 ## Development
 
-Follow the [design](docs/DESIGN.md) and [firmware guide](docs/FIRMWARE.md). Check the [Rev B pin map](firmware/control-board/rev-b.yaml) for both builds. Keep the control board responsible for heat and faults. Preserve fail-off behavior. Validate each affected target with `esphome config` before opening a PR. Keep credentials out of Git.
+Follow the [product requirements](docs/PRD.md), [design](docs/DESIGN.md) and [firmware guide](docs/FIRMWARE.md). Check the [Rev B pin map](firmware/control-board/rev-b.yaml) for both builds. Keep the control board responsible for heat and faults. Preserve fail-off behavior. Validate each affected target with `esphome config` before opening a PR. Keep credentials out of Git.
